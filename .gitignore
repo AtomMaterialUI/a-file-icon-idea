@@ -341,3 +341,5 @@ src/main/resources/assets
 *.library
 
 CHANGELOG.html
+# Throwaway IDE icon extraction
+tmp/ide-icons/
