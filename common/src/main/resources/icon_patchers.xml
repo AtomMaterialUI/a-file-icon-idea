@@ -28,6 +28,8 @@
 
     <iconPatcher name="ExpUI" remove="expui" append="icons/expui"/>
     <iconPatcher name="AI" remove="icons" append="icons/plugins/ai"/>
+    <iconPatcher name="Air" remove="icons" append="icons/plugins/air"/>
+
     <iconPatcher name="Aqua" remove="icons" append="icons/plugins/aqua"/>
     <iconPatcher name="AllIcons" remove="" append="icons"/>
     <iconPatcher name="Checkboxes" remove="com/intellij/ide/ui/laf/icons" append="icons/mt/checkboxes"/>
