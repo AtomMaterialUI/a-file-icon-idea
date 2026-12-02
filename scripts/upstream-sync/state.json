@@ -467,7 +467,7 @@
       "number": 3149,
       "title": "feat: add discord.py cogs icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3149",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -487,7 +487,7 @@
       "number": 3116,
       "title": "feat: add file icon for W++ (.wpp)",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3116",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -497,7 +497,7 @@
       "number": 3084,
       "title": "feat: support Raku",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3084",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1467,7 +1467,7 @@
       "number": 3152,
       "title": "[Icon Request]: Juvix",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3152",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1487,7 +1487,7 @@
       "number": 3124,
       "title": "[Icon Request]: BekaScript",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3124",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -3537,7 +3537,7 @@
       "number": 3087,
       "title": "[Icon Request]: C and C++ Folder",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3087",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
