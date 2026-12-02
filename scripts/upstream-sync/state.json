@@ -4131,6 +4131,26 @@
       "classification": "missing",
       "firstSeen": "2026-12-02T18:30:00.000Z",
       "lastSeen": "2026-12-02T18:30:00.000Z"
+    },
+    "pr-3566": {
+      "type": "pr",
+      "number": 3566,
+      "title": "Update subatom icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3566",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T18:40:00.000Z",
+      "lastSeen": "2026-12-02T18:40:00.000Z"
+    },
+    "pr-3567": {
+      "type": "pr",
+      "number": 3567,
+      "title": "feat: add devprune icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3567",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T18:45:00.000Z",
+      "lastSeen": "2026-12-02T18:45:00.000Z"
     }
   }
 }
