@@ -4171,6 +4171,26 @@
       "classification": "missing",
       "firstSeen": "2026-12-02T18:45:00.000Z",
       "lastSeen": "2026-12-02T18:45:00.000Z"
+    },
+    "pr-3580": {
+      "type": "pr",
+      "number": 3580,
+      "title": "feat: add cnb file icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3580",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T18:50:00.000Z",
+      "lastSeen": "2026-12-02T18:50:00.000Z"
+    },
+    "pr-3573": {
+      "type": "pr",
+      "number": 3573,
+      "title": "feat: add icon for aube",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3573",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T18:55:00.000Z",
+      "lastSeen": "2026-12-02T18:55:00.000Z"
     }
   }
 }
