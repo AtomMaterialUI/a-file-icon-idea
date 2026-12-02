@@ -4191,6 +4191,46 @@
       "classification": "missing",
       "firstSeen": "2026-12-02T18:55:00.000Z",
       "lastSeen": "2026-12-02T18:55:00.000Z"
+    },
+    "pr-3619": {
+      "type": "pr",
+      "number": 3619,
+      "title": "feat(icons): add folder-embeddings icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3619",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:00:00.000Z",
+      "lastSeen": "2026-12-02T19:00:00.000Z"
+    },
+    "pr-3617": {
+      "type": "pr",
+      "number": 3617,
+      "title": "feat: add folder icons for evaluation",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3617",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:00:00.000Z",
+      "lastSeen": "2026-12-02T19:00:00.000Z"
+    },
+    "pr-3601": {
+      "type": "pr",
+      "number": 3601,
+      "title": "feat: add Anthropic and OpenAI folder icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3601",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:00:00.000Z",
+      "lastSeen": "2026-12-02T19:00:00.000Z"
+    },
+    "pr-3600": {
+      "type": "pr",
+      "number": 3600,
+      "title": "feat: Add kadence folder icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3600",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:05:00.000Z",
+      "lastSeen": "2026-12-02T19:05:00.000Z"
     }
   }
 }
