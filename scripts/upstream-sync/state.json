@@ -37,7 +37,7 @@
       "number": 3534,
       "title": "feat: add Canopy icon for canopy.json",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3534",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
