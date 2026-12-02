@@ -167,7 +167,7 @@
       "number": 3480,
       "title": "Feat/add eucode theme",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3480",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -177,7 +177,7 @@
       "number": 3469,
       "title": "feat: add codex folder icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3469",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -987,7 +987,7 @@
       "number": 3478,
       "title": "[Icon Request]: DISCLAIMER",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3478",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1077,7 +1077,7 @@
       "number": 3473,
       "title": "[Icon Request]: eta",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3473",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
