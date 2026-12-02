@@ -517,7 +517,7 @@
       "number": 3032,
       "title": "feat: add folder icon for datastructure",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3032",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1557,7 +1557,7 @@
       "number": 3073,
       "title": "[Icon Request]: <NuekJs>",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3073",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1577,7 +1577,7 @@
       "number": 3059,
       "title": "[Icon Request]: <tailwind>",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3059",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1597,7 +1597,7 @@
       "number": 3037,
       "title": "[Icon Request]: Convex",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3037",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
