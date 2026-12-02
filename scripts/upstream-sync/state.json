@@ -1617,7 +1617,7 @@
       "number": 3009,
       "title": "[Icon Request]: section",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3009",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1647,7 +1647,7 @@
       "number": 2996,
       "title": "[Icon Request]: <Pml>",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2996",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1697,7 +1697,7 @@
       "number": 2939,
       "title": "[Icon Request]: Tarkine",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2939",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -3557,7 +3557,7 @@
       "number": 3018,
       "title": "[Icon Request]: folder icon for \"externals\"",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3018",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
