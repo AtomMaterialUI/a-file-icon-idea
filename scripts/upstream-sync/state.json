@@ -1797,7 +1797,7 @@
       "number": 2866,
       "title": "[Icon Request]: .shopify",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2866",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -2197,7 +2197,7 @@
       "number": 1787,
       "title": "[Icon Request] opentelemetry",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1787",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -2427,7 +2427,7 @@
       "number": 672,
       "title": "[Icon Request] TypeORM",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/672",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -3477,7 +3477,7 @@
       "number": 456,
       "title": "[Icon Request] mixins folder icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/456",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
