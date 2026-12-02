@@ -257,7 +257,7 @@
       "number": 3409,
       "title": "feat: added AI folder icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3409",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1137,7 +1137,7 @@
       "number": 3449,
       "title": "[Icon Request]: Devin",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3449",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1167,7 +1167,7 @@
       "number": 3429,
       "title": "[Icon Request]: Sheets",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3429",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1287,7 +1287,7 @@
       "number": 3415,
       "title": "[Icon Request]: <superpowers/plans>",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3415",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
