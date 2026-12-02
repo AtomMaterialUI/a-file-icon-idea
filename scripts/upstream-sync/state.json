@@ -4311,6 +4311,26 @@
       "classification": "missing",
       "firstSeen": "2026-12-02T19:40:00.000Z",
       "lastSeen": "2026-12-02T19:40:00.000Z"
+    },
+    "pr-3622": {
+      "type": "pr",
+      "number": 3622,
+      "title": "feat: added kelft file icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3622",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:55:00.000Z",
+      "lastSeen": "2026-12-02T19:55:00.000Z"
+    },
+    "pr-3626": {
+      "type": "pr",
+      "number": 3626,
+      "title": "feat: add Frappe ecosystem icon pack",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3626",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:58:00.000Z",
+      "lastSeen": "2026-12-02T19:58:00.000Z"
     }
   }
 }
