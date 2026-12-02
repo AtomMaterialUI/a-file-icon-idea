@@ -12,6 +12,83 @@
 
 ### Other
 
+## 212.0.0 (21.2.0)
+
+### Features
+
+- Adding latest UI Icons:
+  - **Air**
+  - Kubernetes
+  - Docker
+  - JavaScript
+  - DataBase
+
+### Additions
+
+- **New File Icons**:
+  - A11y
+  - Alchemy
+  - AsyncAPI
+  - Aube
+  - Canopy
+  - CNB
+  - Codemod
+  - Convex
+  - Detox
+  - DevPrune
+  - Disclaimer
+  - DJLint
+  - Jules
+  - Kelft
+  - Kiro
+  - Mergify
+  - Nika
+  - Nitro
+  - NXD
+  - Postgraphile
+  - PyTorch
+  - SolidJS
+  - Subatom
+  - Trivy
+  - ty
+  - Wasp
+  - W++
+  - Zod
+- **New Folder Icons**
+  - A11y
+  - Anthropic
+  - C
+  - C++
+  - CNB
+  - Codemod
+  - Cogs
+  - Convex
+  - Dashboard
+  - DevOps
+  - Disclaimer
+  - Dollar
+  - Evaluation
+  - gRPC
+  - Jules
+  - Kiro
+  - Kiro Powers
+  - Kiro Steering
+  - Login
+  - Nika
+  - OpenAI
+  - OpenSpec
+  - Payment
+  - Postgraphile
+  - Presenter
+  - Products
+  - Sheets
+  - Shopify
+  - Signup
+  - Subatom
+  - Tailwind
+  - TensorFlow
+  - Wishlist
+
 ## 211.0.0 (21.1.0)
 
 ### Fixes
