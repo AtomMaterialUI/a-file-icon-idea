@@ -118,10 +118,20 @@ export async function fetchUpstreamItems(includeClosed) {
   return best;
 }
 
+const NON_REQUEST_LABELS = ['bug', 'enhancement', 'question', 'help wanted', 'missing api support'];
+const ICON_TITLE = /\b(icons?|folders?)\b/;
+const NON_REQUEST_TITLE =
+  /\[(bug|feat(ure)?|feature request)\]|\bbug\b|\b(settings?|customi[sz]e|customi[sz]ation|associations?|doesn'?t|does not|won'?t|not (working|work|showing)|broken|fix|docs?|documentation|opacity|saturation|theme colou?rs?)\b/;
+
+// Labelled requests always count. Otherwise a title that mentions an icon or
+// folder counts unless it reads like a bug, setting or API/feature request.
 export function isIconRelevant(item) {
   const labels = (item.labels || []).map((label) => (typeof label === 'string' ? label : label.name || '').toLowerCase());
   const title = (item.title || '').toLowerCase();
 
   if (labels.includes('icon request') || labels.includes('icons')) return true;
-  return title.includes('[icon request]') || title.includes('icon request');
+  if (title.includes('icon request')) return true;
+  if (labels.some((label) => NON_REQUEST_LABELS.includes(label))) return false;
+
+  return ICON_TITLE.test(title) && !NON_REQUEST_TITLE.test(title);
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-07-31T18:05:01.906Z",
+  "updatedAt": "2026-12-02T19:08:05.432Z",
   "items": {
     "pr-3550": {
       "type": "pr",
@@ -27,10 +27,10 @@
       "number": 3540,
       "title": "Add Plix language icon support",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3540",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3534": {
       "type": "pr",
@@ -38,9 +38,9 @@
       "title": "feat: add Canopy icon for canopy.json",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3534",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3531": {
       "type": "pr",
@@ -50,7 +50,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3530": {
       "type": "pr",
@@ -60,7 +60,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3529": {
       "type": "pr",
@@ -68,9 +68,9 @@
       "title": "feat: add nika file and folder icons",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3529",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3523": {
       "type": "pr",
@@ -80,7 +80,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3522": {
       "type": "pr",
@@ -90,7 +90,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3517": {
       "type": "pr",
@@ -100,7 +100,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3514": {
       "type": "pr",
@@ -110,7 +110,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3500": {
       "type": "pr",
@@ -120,7 +120,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3490": {
       "type": "pr",
@@ -130,7 +130,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3486": {
       "type": "pr",
@@ -140,7 +140,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3485": {
       "type": "pr",
@@ -150,7 +150,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3483": {
       "type": "pr",
@@ -160,7 +160,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3480": {
       "type": "pr",
@@ -170,7 +170,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3469": {
       "type": "pr",
@@ -178,9 +178,9 @@
       "title": "feat: add codex folder icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3469",
       "status": "ignored",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3463": {
       "type": "pr",
@@ -200,7 +200,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3446": {
       "type": "pr",
@@ -210,7 +210,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3445": {
       "type": "pr",
@@ -230,7 +230,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3432": {
       "type": "pr",
@@ -240,7 +240,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3430": {
       "type": "pr",
@@ -250,7 +250,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3409": {
       "type": "pr",
@@ -260,7 +260,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3407": {
       "type": "pr",
@@ -270,7 +270,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3405": {
       "type": "pr",
@@ -280,7 +280,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3402": {
       "type": "pr",
@@ -290,7 +290,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3393": {
       "type": "pr",
@@ -298,9 +298,9 @@
       "title": "feat(icon): File and folder icons for Postgraphile",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3393",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3373": {
       "type": "pr",
@@ -310,7 +310,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3370": {
       "type": "pr",
@@ -320,7 +320,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3343": {
       "type": "pr",
@@ -330,7 +330,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3342": {
       "type": "pr",
@@ -340,7 +340,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3332": {
       "type": "pr",
@@ -350,7 +350,7 @@
       "status": "ported",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3314": {
       "type": "pr",
@@ -360,7 +360,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3306": {
       "type": "pr",
@@ -370,7 +370,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3269": {
       "type": "pr",
@@ -378,9 +378,9 @@
       "title": "feat: add devops folder icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3269",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3250": {
       "type": "pr",
@@ -390,7 +390,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3248": {
       "type": "pr",
@@ -398,9 +398,9 @@
       "title": "feat: Add convex file and folder icons",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3248",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3247": {
       "type": "pr",
@@ -410,7 +410,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3241": {
       "type": "pr",
@@ -430,7 +430,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3221": {
       "type": "pr",
@@ -440,7 +440,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3191": {
       "type": "pr",
@@ -450,7 +450,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3173": {
       "type": "pr",
@@ -460,7 +460,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3149": {
       "type": "pr",
@@ -468,9 +468,9 @@
       "title": "feat: add discord.py cogs icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3149",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3117": {
       "type": "pr",
@@ -480,7 +480,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3116": {
       "type": "pr",
@@ -490,7 +490,7 @@
       "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3084": {
       "type": "pr",
@@ -500,7 +500,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3076": {
       "type": "pr",
@@ -510,7 +510,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3032": {
       "type": "pr",
@@ -520,7 +520,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3015": {
       "type": "pr",
@@ -540,7 +540,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-2948": {
       "type": "pr",
@@ -550,7 +550,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-2896": {
       "type": "pr",
@@ -560,7 +560,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-2832": {
       "type": "pr",
@@ -570,7 +570,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-2783": {
       "type": "pr",
@@ -580,7 +580,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2724": {
       "type": "issue",
@@ -588,9 +588,9 @@
       "title": "[Icon Request]: encore ",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2724",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2722": {
       "type": "issue",
@@ -598,9 +598,9 @@
       "title": "[Icon Request]: Policies",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2722",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2721": {
       "type": "issue",
@@ -610,7 +610,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2718": {
       "type": "issue",
@@ -620,7 +620,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2715": {
       "type": "issue",
@@ -630,7 +630,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2687": {
       "type": "issue",
@@ -640,7 +640,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2668": {
       "type": "issue",
@@ -650,7 +650,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2667": {
       "type": "issue",
@@ -660,7 +660,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2662": {
       "type": "issue",
@@ -668,9 +668,9 @@
       "title": "[Icon Request]: pocketbase",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2662",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2650": {
       "type": "issue",
@@ -680,7 +680,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2631": {
       "type": "issue",
@@ -690,7 +690,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2625": {
       "type": "issue",
@@ -700,7 +700,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2613": {
       "type": "issue",
@@ -710,7 +710,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2610": {
       "type": "issue",
@@ -718,9 +718,9 @@
       "title": "[Icon Request]: cnb",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2610",
       "status": "ignored",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2589": {
       "type": "issue",
@@ -730,7 +730,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2587": {
       "type": "issue",
@@ -740,7 +740,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2584": {
       "type": "issue",
@@ -750,7 +750,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2560": {
       "type": "issue",
@@ -760,7 +760,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2550": {
       "type": "issue",
@@ -770,7 +770,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2545": {
       "type": "issue",
@@ -780,7 +780,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2544": {
       "type": "issue",
@@ -790,7 +790,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2543": {
       "type": "issue",
@@ -800,7 +800,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2542": {
       "type": "issue",
@@ -810,7 +810,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2539": {
       "type": "issue",
@@ -820,7 +820,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2537": {
       "type": "issue",
@@ -830,7 +830,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2534": {
       "type": "issue",
@@ -840,7 +840,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2525": {
       "type": "issue",
@@ -850,7 +850,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2506": {
       "type": "issue",
@@ -860,7 +860,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2417": {
       "type": "issue",
@@ -870,7 +870,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2410": {
       "type": "issue",
@@ -880,7 +880,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2268": {
       "type": "issue",
@@ -890,7 +890,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2197": {
       "type": "issue",
@@ -900,7 +900,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2196": {
       "type": "issue",
@@ -910,7 +910,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-2162": {
       "type": "pr",
@@ -920,7 +920,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-30T19:10:13.183Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2047": {
       "type": "issue",
@@ -930,7 +930,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1437": {
       "type": "issue",
@@ -940,7 +940,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1300": {
       "type": "issue",
@@ -948,9 +948,9 @@
       "title": "[Icon Request] DevMoji",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1300",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3552": {
       "type": "issue",
@@ -958,9 +958,9 @@
       "title": "[Icon Request]: Zod",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3552",
       "status": "ignored",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T14:33:18.825Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3546": {
       "type": "issue",
@@ -970,7 +970,7 @@
       "status": "ported",
       "classification": "present",
       "firstSeen": "2026-07-31T16:27:34.538Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3535": {
       "type": "issue",
@@ -978,9 +978,9 @@
       "title": "[Icon Request]: direnv",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3535",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3478": {
       "type": "issue",
@@ -988,9 +988,9 @@
       "title": "[Icon Request]: DISCLAIMER",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3478",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3501": {
       "type": "issue",
@@ -998,9 +998,9 @@
       "title": "[Icon Request]: AsyncAPI",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3501",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3499": {
       "type": "issue",
@@ -1008,9 +1008,9 @@
       "title": "[Icon Request]: Nitro",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3499",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3498": {
       "type": "issue",
@@ -1018,9 +1018,9 @@
       "title": "[Icon Request]: trivy",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3498",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3525": {
       "type": "issue",
@@ -1028,9 +1028,9 @@
       "title": "[Icon Request]: lifecycle folder directory",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3525",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3385": {
       "type": "issue",
@@ -1040,7 +1040,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3472": {
       "type": "issue",
@@ -1048,9 +1048,9 @@
       "title": "[Icon Request]: Codex/Chatgpt",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3472",
       "status": "pending",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3481": {
       "type": "issue",
@@ -1060,7 +1060,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3520": {
       "type": "issue",
@@ -1068,9 +1068,9 @@
       "title": "[Icon Request]: Presenter (Model-View-Presenter)",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3520",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3473": {
       "type": "issue",
@@ -1080,7 +1080,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3494": {
       "type": "issue",
@@ -1090,7 +1090,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3493": {
       "type": "issue",
@@ -1100,7 +1100,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3456": {
       "type": "issue",
@@ -1108,9 +1108,9 @@
       "title": "[Icon Request]: Jules",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3456",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3310": {
       "type": "issue",
@@ -1130,7 +1130,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3449": {
       "type": "issue",
@@ -1140,7 +1140,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3440": {
       "type": "issue",
@@ -1148,9 +1148,9 @@
       "title": "[Icon Request]: detox",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3440",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3496": {
       "type": "issue",
@@ -1160,7 +1160,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3429": {
       "type": "issue",
@@ -1168,9 +1168,9 @@
       "title": "[Icon Request]: Sheets",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3429",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3451": {
       "type": "issue",
@@ -1180,7 +1180,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3484": {
       "type": "issue",
@@ -1190,7 +1190,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3457": {
       "type": "issue",
@@ -1200,7 +1200,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3495": {
       "type": "issue",
@@ -1208,9 +1208,9 @@
       "title": "[Icon Request]: Wasp framework \"Wasp Spec\" files",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3495",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3230": {
       "type": "issue",
@@ -1220,7 +1220,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3403": {
       "type": "issue",
@@ -1230,7 +1230,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3328": {
       "type": "issue",
@@ -1240,7 +1240,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3287": {
       "type": "issue",
@@ -1250,7 +1250,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3346": {
       "type": "issue",
@@ -1260,7 +1260,7 @@
       "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3399": {
       "type": "issue",
@@ -1270,7 +1270,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3482": {
       "type": "issue",
@@ -1280,7 +1280,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3415": {
       "type": "issue",
@@ -1288,9 +1288,9 @@
       "title": "[Icon Request]: <superpowers/plans>",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3415",
       "status": "ignored",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3361": {
       "type": "issue",
@@ -1300,7 +1300,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3406": {
       "type": "issue",
@@ -1310,7 +1310,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3291": {
       "type": "issue",
@@ -1320,7 +1320,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3327": {
       "type": "issue",
@@ -1330,7 +1330,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3303": {
       "type": "issue",
@@ -1340,7 +1340,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3471": {
       "type": "issue",
@@ -1350,7 +1350,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3290": {
       "type": "issue",
@@ -1360,7 +1360,7 @@
       "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3347": {
       "type": "issue",
@@ -1370,7 +1370,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3270": {
       "type": "issue",
@@ -1380,7 +1380,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2095": {
       "type": "issue",
@@ -1390,7 +1390,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3195": {
       "type": "issue",
@@ -1400,7 +1400,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3021": {
       "type": "issue",
@@ -1410,7 +1410,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3227": {
       "type": "issue",
@@ -1418,9 +1418,9 @@
       "title": "[Icon Request]: Alchemy",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3227",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3214": {
       "type": "issue",
@@ -1430,7 +1430,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3167": {
       "type": "issue",
@@ -1438,9 +1438,9 @@
       "title": "[Icon Request]: solidjs",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3167",
       "status": "ignored",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2031": {
       "type": "issue",
@@ -1448,9 +1448,9 @@
       "title": "[Icon Request] Livewire",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2031",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3159": {
       "type": "issue",
@@ -1460,7 +1460,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3152": {
       "type": "issue",
@@ -1470,7 +1470,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3300": {
       "type": "issue",
@@ -1480,7 +1480,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3124": {
       "type": "issue",
@@ -1490,7 +1490,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3080": {
       "type": "issue",
@@ -1498,9 +1498,9 @@
       "title": "[Icon Request]: GRPC",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3080",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3115": {
       "type": "issue",
@@ -1508,9 +1508,9 @@
       "title": "[Icon Request]: djLint",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3115",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3109": {
       "type": "issue",
@@ -1520,7 +1520,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3097": {
       "type": "issue",
@@ -1530,7 +1530,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3350": {
       "type": "issue",
@@ -1540,7 +1540,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3345": {
       "type": "issue",
@@ -1550,7 +1550,7 @@
       "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3073": {
       "type": "issue",
@@ -1560,7 +1560,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3040": {
       "type": "issue",
@@ -1570,7 +1570,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3059": {
       "type": "issue",
@@ -1578,9 +1578,9 @@
       "title": "[Icon Request]: <tailwind>",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3059",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3058": {
       "type": "issue",
@@ -1590,7 +1590,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3037": {
       "type": "issue",
@@ -1598,9 +1598,9 @@
       "title": "[Icon Request]: Convex",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3037",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3033": {
       "type": "issue",
@@ -1610,7 +1610,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3009": {
       "type": "issue",
@@ -1618,9 +1618,9 @@
       "title": "[Icon Request]: section",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3009",
       "status": "ignored",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3271": {
       "type": "issue",
@@ -1630,7 +1630,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3000": {
       "type": "issue",
@@ -1640,7 +1640,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2996": {
       "type": "issue",
@@ -1650,7 +1650,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3323": {
       "type": "issue",
@@ -1660,7 +1660,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2930": {
       "type": "issue",
@@ -1670,7 +1670,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1699": {
       "type": "issue",
@@ -1680,7 +1680,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2950": {
       "type": "issue",
@@ -1690,7 +1690,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2939": {
       "type": "issue",
@@ -1700,7 +1700,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-932": {
       "type": "issue",
@@ -1710,7 +1710,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2929": {
       "type": "issue",
@@ -1740,7 +1740,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2912": {
       "type": "issue",
@@ -1750,7 +1750,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2911": {
       "type": "issue",
@@ -1758,9 +1758,9 @@
       "title": "[Icon Request]: PyTorch",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2911",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2909": {
       "type": "issue",
@@ -1770,7 +1770,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2891": {
       "type": "issue",
@@ -1778,9 +1778,9 @@
       "title": "[Icon Request]: Codemod",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2891",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2883": {
       "type": "issue",
@@ -1790,7 +1790,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2866": {
       "type": "issue",
@@ -1798,9 +1798,9 @@
       "title": "[Icon Request]: .shopify",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2866",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1593": {
       "type": "issue",
@@ -1810,7 +1810,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2377": {
       "type": "issue",
@@ -1820,7 +1820,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2375": {
       "type": "issue",
@@ -1830,7 +1830,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2363": {
       "type": "issue",
@@ -1840,7 +1840,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2312": {
       "type": "issue",
@@ -1850,7 +1850,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2321": {
       "type": "issue",
@@ -1860,7 +1860,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2315": {
       "type": "issue",
@@ -1870,7 +1870,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2293": {
       "type": "issue",
@@ -1878,9 +1878,9 @@
       "title": "[Icon Request] FlatBuffers",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2293",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2272": {
       "type": "issue",
@@ -1890,7 +1890,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2257": {
       "type": "issue",
@@ -1900,7 +1900,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2230": {
       "type": "issue",
@@ -1910,7 +1910,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2209": {
       "type": "issue",
@@ -1920,7 +1920,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2150": {
       "type": "issue",
@@ -1930,7 +1930,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2108": {
       "type": "issue",
@@ -1940,7 +1940,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1646": {
       "type": "issue",
@@ -1950,7 +1950,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2100": {
       "type": "issue",
@@ -1960,7 +1960,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2096": {
       "type": "issue",
@@ -1970,7 +1970,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2086": {
       "type": "issue",
@@ -1980,7 +1980,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2084": {
       "type": "issue",
@@ -1990,7 +1990,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2079": {
       "type": "issue",
@@ -1998,9 +1998,9 @@
       "title": "[Icon Request] KDL",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2079",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2076": {
       "type": "issue",
@@ -2010,7 +2010,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2070": {
       "type": "issue",
@@ -2020,7 +2020,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2061": {
       "type": "issue",
@@ -2028,9 +2028,9 @@
       "title": "[Icon Request] BCheck",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2061",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2038": {
       "type": "issue",
@@ -2050,7 +2050,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2015": {
       "type": "issue",
@@ -2060,7 +2060,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2013": {
       "type": "issue",
@@ -2070,7 +2070,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2004": {
       "type": "issue",
@@ -2080,7 +2080,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1982": {
       "type": "issue",
@@ -2090,7 +2090,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1980": {
       "type": "issue",
@@ -2100,7 +2100,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1932": {
       "type": "issue",
@@ -2110,7 +2110,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1905": {
       "type": "issue",
@@ -2120,7 +2120,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1895": {
       "type": "issue",
@@ -2130,7 +2130,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1843": {
       "type": "issue",
@@ -2140,7 +2140,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1785": {
       "type": "issue",
@@ -2150,7 +2150,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1822": {
       "type": "issue",
@@ -2160,7 +2160,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1816": {
       "type": "issue",
@@ -2170,7 +2170,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1719": {
       "type": "issue",
@@ -2178,9 +2178,9 @@
       "title": "[Icon Request] RabbitMQ",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1719",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1665": {
       "type": "issue",
@@ -2190,7 +2190,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1787": {
       "type": "issue",
@@ -2200,7 +2200,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1775": {
       "type": "issue",
@@ -2210,7 +2210,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1658": {
       "type": "issue",
@@ -2220,7 +2220,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1563": {
       "type": "issue",
@@ -2230,7 +2230,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1578": {
       "type": "issue",
@@ -2240,7 +2240,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1547": {
       "type": "issue",
@@ -2250,7 +2250,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1509": {
       "type": "issue",
@@ -2260,7 +2260,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1518": {
       "type": "issue",
@@ -2270,7 +2270,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1494": {
       "type": "issue",
@@ -2280,7 +2280,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1473": {
       "type": "issue",
@@ -2290,7 +2290,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1430": {
       "type": "issue",
@@ -2300,7 +2300,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1321": {
       "type": "issue",
@@ -2310,7 +2310,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1332": {
       "type": "issue",
@@ -2320,7 +2320,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1318": {
       "type": "issue",
@@ -2330,7 +2330,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1293": {
       "type": "issue",
@@ -2338,9 +2338,9 @@
       "title": "[Icon Request] soql",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1293",
       "status": "ignored",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1292": {
       "type": "issue",
@@ -2350,7 +2350,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1207": {
       "type": "issue",
@@ -2360,7 +2360,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1263": {
       "type": "issue",
@@ -2370,7 +2370,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1242": {
       "type": "issue",
@@ -2380,7 +2380,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-742": {
       "type": "issue",
@@ -2390,7 +2390,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-452": {
       "type": "issue",
@@ -2400,7 +2400,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-775": {
       "type": "issue",
@@ -2410,7 +2410,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-538": {
       "type": "issue",
@@ -2420,7 +2420,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-672": {
       "type": "issue",
@@ -2428,9 +2428,9 @@
       "title": "[Icon Request] TypeORM",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/672",
       "status": "ignored",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-473": {
       "type": "issue",
@@ -2440,7 +2440,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.578Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3226": {
       "type": "issue",
@@ -2450,7 +2450,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3220": {
       "type": "issue",
@@ -2460,7 +2460,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3164": {
       "type": "issue",
@@ -2470,7 +2470,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3284": {
       "type": "issue",
@@ -2480,7 +2480,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3264": {
       "type": "issue",
@@ -2490,7 +2490,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3041": {
       "type": "issue",
@@ -2500,7 +2500,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3262": {
       "type": "issue",
@@ -2510,7 +2510,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2953": {
       "type": "issue",
@@ -2520,7 +2520,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2910": {
       "type": "issue",
@@ -2530,14 +2530,14 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2846": {
       "type": "issue",
       "number": 2846,
       "title": "[Icon Request]: dao, dto",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2846",
-      "status": "pending",
+      "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -2550,7 +2550,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-568": {
       "type": "issue",
@@ -2560,7 +2560,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3251": {
       "type": "issue",
@@ -2570,7 +2570,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2283": {
       "type": "issue",
@@ -2580,7 +2580,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1623": {
       "type": "issue",
@@ -2590,7 +2590,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2330": {
       "type": "issue",
@@ -2600,7 +2600,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2376": {
       "type": "issue",
@@ -2610,7 +2610,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1986": {
       "type": "issue",
@@ -2620,7 +2620,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1669": {
       "type": "issue",
@@ -2630,7 +2630,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2124": {
       "type": "issue",
@@ -2640,7 +2640,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2158": {
       "type": "issue",
@@ -2650,7 +2650,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2208": {
       "type": "issue",
@@ -2660,7 +2660,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2085": {
       "type": "issue",
@@ -2670,7 +2670,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-777": {
       "type": "issue",
@@ -2680,7 +2680,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2113": {
       "type": "issue",
@@ -2690,7 +2690,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2107": {
       "type": "issue",
@@ -2700,7 +2700,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1255": {
       "type": "issue",
@@ -2710,7 +2710,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2048": {
       "type": "issue",
@@ -2720,7 +2720,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1885": {
       "type": "issue",
@@ -2730,7 +2730,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1876": {
       "type": "issue",
@@ -2740,7 +2740,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1848": {
       "type": "issue",
@@ -2750,7 +2750,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1844": {
       "type": "issue",
@@ -2760,7 +2760,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1808": {
       "type": "issue",
@@ -2770,7 +2770,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1702": {
       "type": "issue",
@@ -2780,7 +2780,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1797": {
       "type": "issue",
@@ -2788,9 +2788,9 @@
       "title": "[Icon Request] Mikro ORM",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1797",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1781": {
       "type": "issue",
@@ -2800,7 +2800,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1784": {
       "type": "issue",
@@ -2810,7 +2810,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1261": {
       "type": "issue",
@@ -2820,7 +2820,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1696": {
       "type": "issue",
@@ -2830,7 +2830,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1670": {
       "type": "issue",
@@ -2840,7 +2840,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1661": {
       "type": "issue",
@@ -2850,7 +2850,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1628": {
       "type": "issue",
@@ -2860,7 +2860,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1621": {
       "type": "issue",
@@ -2870,7 +2870,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1280": {
       "type": "issue",
@@ -2880,7 +2880,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1568": {
       "type": "issue",
@@ -2890,7 +2890,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1531": {
       "type": "issue",
@@ -2900,7 +2900,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1492": {
       "type": "issue",
@@ -2910,7 +2910,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1441": {
       "type": "issue",
@@ -2920,7 +2920,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1408": {
       "type": "issue",
@@ -2930,7 +2930,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1421": {
       "type": "issue",
@@ -2940,7 +2940,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1371": {
       "type": "issue",
@@ -2950,7 +2950,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1345": {
       "type": "issue",
@@ -2960,7 +2960,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1206": {
       "type": "issue",
@@ -2970,7 +2970,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1210": {
       "type": "issue",
@@ -2980,7 +2980,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1260": {
       "type": "issue",
@@ -2990,7 +2990,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1236": {
       "type": "issue",
@@ -3000,7 +3000,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1150": {
       "type": "issue",
@@ -3010,7 +3010,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1160": {
       "type": "issue",
@@ -3020,7 +3020,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-427": {
       "type": "issue",
@@ -3030,7 +3030,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-554": {
       "type": "issue",
@@ -3040,7 +3040,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-478": {
       "type": "issue",
@@ -3050,7 +3050,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-504": {
       "type": "issue",
@@ -3060,7 +3060,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-487": {
       "type": "issue",
@@ -3070,7 +3070,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-523": {
       "type": "issue",
@@ -3080,7 +3080,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-843": {
       "type": "issue",
@@ -3090,7 +3090,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-648": {
       "type": "issue",
@@ -3100,7 +3100,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3213": {
       "type": "issue",
@@ -3110,7 +3110,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3150": {
       "type": "issue",
@@ -3120,7 +3120,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3302": {
       "type": "issue",
@@ -3130,7 +3130,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2306": {
       "type": "issue",
@@ -3140,7 +3140,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3019": {
       "type": "issue",
@@ -3150,7 +3150,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2974": {
       "type": "issue",
@@ -3160,7 +3160,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2916": {
       "type": "issue",
@@ -3168,9 +3168,9 @@
       "title": "[Icon Request]: add solidjs iconpack",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2916",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2881": {
       "type": "issue",
@@ -3180,7 +3180,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-656": {
       "type": "issue",
@@ -3190,7 +3190,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2161": {
       "type": "issue",
@@ -3200,7 +3200,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2278": {
       "type": "issue",
@@ -3208,9 +3208,9 @@
       "title": "[Icon Request] @exlint.io/inflint",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2278",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1439": {
       "type": "issue",
@@ -3220,7 +3220,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2273": {
       "type": "issue",
@@ -3230,7 +3230,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2120": {
       "type": "issue",
@@ -3240,7 +3240,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2005": {
       "type": "issue",
@@ -3250,7 +3250,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1990": {
       "type": "issue",
@@ -3260,7 +3260,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-498": {
       "type": "issue",
@@ -3270,7 +3270,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1961": {
       "type": "issue",
@@ -3280,7 +3280,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1921": {
       "type": "issue",
@@ -3290,7 +3290,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1873": {
       "type": "issue",
@@ -3300,7 +3300,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1856": {
       "type": "issue",
@@ -3310,7 +3310,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1769": {
       "type": "issue",
@@ -3320,7 +3320,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1780": {
       "type": "issue",
@@ -3330,7 +3330,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1637": {
       "type": "issue",
@@ -3340,7 +3340,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1457": {
       "type": "issue",
@@ -3350,7 +3350,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1640": {
       "type": "issue",
@@ -3360,7 +3360,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1561": {
       "type": "issue",
@@ -3370,7 +3370,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1550": {
       "type": "issue",
@@ -3380,7 +3380,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1406": {
       "type": "issue",
@@ -3390,7 +3390,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1400": {
       "type": "issue",
@@ -3400,7 +3400,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1274": {
       "type": "issue",
@@ -3410,7 +3410,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1005": {
       "type": "issue",
@@ -3420,7 +3420,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1205": {
       "type": "issue",
@@ -3430,7 +3430,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1143": {
       "type": "issue",
@@ -3440,7 +3440,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1095": {
       "type": "issue",
@@ -3450,7 +3450,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1090": {
       "type": "issue",
@@ -3470,7 +3470,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-456": {
       "type": "issue",
@@ -3478,9 +3478,9 @@
       "title": "[Icon Request] mixins folder icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/456",
       "status": "ignored",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-735": {
       "type": "issue",
@@ -3490,7 +3490,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-578": {
       "type": "issue",
@@ -3498,9 +3498,9 @@
       "title": "[Icon Request] cronjobs folder icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/578",
       "status": "ignored",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-663": {
       "type": "issue",
@@ -3510,7 +3510,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-767": {
       "type": "issue",
@@ -3520,7 +3520,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3205": {
       "type": "issue",
@@ -3530,7 +3530,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3087": {
       "type": "issue",
@@ -3540,7 +3540,7 @@
       "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-522": {
       "type": "issue",
@@ -3550,7 +3550,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3018": {
       "type": "issue",
@@ -3558,9 +3558,9 @@
       "title": "[Icon Request]: folder icon for \"externals\"",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3018",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1839": {
       "type": "issue",
@@ -3570,7 +3570,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2014": {
       "type": "issue",
@@ -3580,7 +3580,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2103": {
       "type": "issue",
@@ -3590,7 +3590,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1993": {
       "type": "issue",
@@ -3600,7 +3600,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1989": {
       "type": "issue",
@@ -3610,7 +3610,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1936": {
       "type": "issue",
@@ -3620,7 +3620,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1911": {
       "type": "issue",
@@ -3630,7 +3630,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1681": {
       "type": "issue",
@@ -3640,7 +3640,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1674": {
       "type": "issue",
@@ -3650,7 +3650,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1557": {
       "type": "issue",
@@ -3660,7 +3660,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-888": {
       "type": "issue",
@@ -3670,7 +3670,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1234": {
       "type": "issue",
@@ -3680,7 +3680,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1259": {
       "type": "issue",
@@ -3690,7 +3690,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-353": {
       "type": "issue",
@@ -3700,7 +3700,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:21:17.233Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-440": {
       "type": "issue",
@@ -3710,7 +3710,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:22:09.377Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-379": {
       "type": "issue",
@@ -3720,7 +3720,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-786": {
       "type": "issue",
@@ -3730,7 +3730,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-732": {
       "type": "issue",
@@ -3740,7 +3740,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-579": {
       "type": "issue",
@@ -3750,7 +3750,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2092": {
       "type": "issue",
@@ -3760,7 +3760,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2977": {
       "type": "issue",
@@ -3770,7 +3770,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3007": {
       "type": "issue",
@@ -3780,7 +3780,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3261": {
       "type": "issue",
@@ -3790,7 +3790,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3008": {
       "type": "issue",
@@ -3800,7 +3800,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1700": {
       "type": "issue",
@@ -3810,7 +3810,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1087": {
       "type": "issue",
@@ -3820,7 +3820,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2036": {
       "type": "issue",
@@ -3830,7 +3830,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1973": {
       "type": "issue",
@@ -3840,7 +3840,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1825": {
       "type": "issue",
@@ -3850,7 +3850,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1172": {
       "type": "issue",
@@ -3860,7 +3860,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1277": {
       "type": "issue",
@@ -3868,9 +3868,9 @@
       "title": "[Icon Request] <discord.py(or fork) cogs>",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1277",
       "status": "ignored",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1017": {
       "type": "issue",
@@ -3880,7 +3880,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1024": {
       "type": "issue",
@@ -3890,7 +3890,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1039": {
       "type": "issue",
@@ -3900,7 +3900,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1101": {
       "type": "issue",
@@ -3910,7 +3910,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-407": {
       "type": "issue",
@@ -3920,7 +3920,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:22:09.370Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-830": {
       "type": "issue",
@@ -3928,9 +3928,9 @@
       "title": "[Folder Icon Request] Laravel Livewire Folder Icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/830",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-3104": {
       "type": "issue",
@@ -3940,7 +3940,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1866": {
       "type": "issue",
@@ -3950,7 +3950,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1865": {
       "type": "issue",
@@ -3960,7 +3960,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1392": {
       "type": "issue",
@@ -3970,7 +3970,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1158": {
       "type": "issue",
@@ -3980,7 +3980,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-451": {
       "type": "issue",
@@ -3990,7 +3990,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:22:09.377Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2378": {
       "type": "issue",
@@ -4000,7 +4000,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2221": {
       "type": "issue",
@@ -4010,7 +4010,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2025": {
       "type": "issue",
@@ -4020,7 +4020,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1985": {
       "type": "issue",
@@ -4030,7 +4030,7 @@
       "status": "ignored",
       "classification": "review",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-857": {
       "type": "issue",
@@ -4040,7 +4040,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1660": {
       "type": "issue",
@@ -4050,7 +4050,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1104": {
       "type": "issue",
@@ -4060,7 +4060,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-885": {
       "type": "issue",
@@ -4070,7 +4070,7 @@
       "status": "ignored",
       "classification": "present",
       "firstSeen": "2026-07-31T17:28:50.580Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2181": {
       "type": "issue",
@@ -4080,7 +4080,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1619": {
       "type": "issue",
@@ -4090,7 +4090,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1554": {
       "type": "issue",
@@ -4100,7 +4100,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-1688": {
       "type": "issue",
@@ -4110,7 +4110,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "issue-2923": {
       "type": "issue",
@@ -4120,7 +4120,7 @@
       "status": "pending",
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
-      "lastSeen": "2026-07-31T18:05:01.906Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-2499": {
       "type": "pr",
@@ -4138,9 +4138,9 @@
       "title": "Update subatom icons",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3566",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-12-02T18:40:00.000Z",
-      "lastSeen": "2026-12-02T18:40:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3567": {
       "type": "pr",
@@ -4148,9 +4148,9 @@
       "title": "feat: add devprune icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3567",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-12-02T18:45:00.000Z",
-      "lastSeen": "2026-12-02T18:45:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3589": {
       "type": "pr",
@@ -4158,9 +4158,9 @@
       "title": "feat: add zod icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3589",
       "status": "ported",
-      "classification": "missing",
+      "classification": "review",
       "firstSeen": "2026-12-02T18:50:00.000Z",
-      "lastSeen": "2026-12-02T18:50:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3581": {
       "type": "pr",
@@ -4168,9 +4168,9 @@
       "title": "feat: add NXD language icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3581",
       "status": "ported",
-      "classification": "missing",
+      "classification": "review",
       "firstSeen": "2026-12-02T18:45:00.000Z",
-      "lastSeen": "2026-12-02T18:45:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3580": {
       "type": "pr",
@@ -4178,9 +4178,9 @@
       "title": "feat: add cnb file icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3580",
       "status": "ported",
-      "classification": "missing",
+      "classification": "review",
       "firstSeen": "2026-12-02T18:50:00.000Z",
-      "lastSeen": "2026-12-02T18:50:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3573": {
       "type": "pr",
@@ -4188,9 +4188,9 @@
       "title": "feat: add icon for aube",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3573",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-12-02T18:55:00.000Z",
-      "lastSeen": "2026-12-02T18:55:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3619": {
       "type": "pr",
@@ -4200,7 +4200,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-12-02T19:00:00.000Z",
-      "lastSeen": "2026-12-02T19:00:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3617": {
       "type": "pr",
@@ -4208,9 +4208,9 @@
       "title": "feat: add folder icons for evaluation",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3617",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-12-02T19:00:00.000Z",
-      "lastSeen": "2026-12-02T19:00:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3601": {
       "type": "pr",
@@ -4218,9 +4218,9 @@
       "title": "feat: add Anthropic and OpenAI folder icons",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3601",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-12-02T19:00:00.000Z",
-      "lastSeen": "2026-12-02T19:00:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3600": {
       "type": "pr",
@@ -4230,7 +4230,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-12-02T19:05:00.000Z",
-      "lastSeen": "2026-12-02T19:05:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3598": {
       "type": "pr",
@@ -4240,7 +4240,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-12-02T19:10:00.000Z",
-      "lastSeen": "2026-12-02T19:10:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3591": {
       "type": "pr",
@@ -4250,7 +4250,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-12-02T19:15:00.000Z",
-      "lastSeen": "2026-12-02T19:15:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3659": {
       "type": "pr",
@@ -4258,9 +4258,9 @@
       "title": "feat: add accessibility file and folder icons",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3659",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-12-02T19:20:00.000Z",
-      "lastSeen": "2026-12-02T19:20:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3654": {
       "type": "pr",
@@ -4270,7 +4270,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-12-02T19:20:00.000Z",
-      "lastSeen": "2026-12-02T19:20:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3649": {
       "type": "pr",
@@ -4278,9 +4278,9 @@
       "title": "feat: add OpenSpec folder icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3649",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-12-02T19:25:00.000Z",
-      "lastSeen": "2026-12-02T19:25:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3640": {
       "type": "pr",
@@ -4290,7 +4290,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-12-02T19:30:00.000Z",
-      "lastSeen": "2026-12-02T19:30:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3639": {
       "type": "pr",
@@ -4300,7 +4300,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-12-02T19:35:00.000Z",
-      "lastSeen": "2026-12-02T19:35:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3629": {
       "type": "pr",
@@ -4310,7 +4310,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-12-02T19:40:00.000Z",
-      "lastSeen": "2026-12-02T19:40:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3622": {
       "type": "pr",
@@ -4318,9 +4318,9 @@
       "title": "feat: added kelft file icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3622",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-12-02T19:55:00.000Z",
-      "lastSeen": "2026-12-02T19:55:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3626": {
       "type": "pr",
@@ -4330,7 +4330,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-12-02T19:58:00.000Z",
-      "lastSeen": "2026-12-02T19:58:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3671": {
       "type": "pr",
@@ -4340,7 +4340,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-12-02T20:00:00.000Z",
-      "lastSeen": "2026-12-02T20:00:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3667": {
       "type": "pr",
@@ -4348,9 +4348,9 @@
       "title": "feat: add Mergify icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3667",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-12-02T20:00:00.000Z",
-      "lastSeen": "2026-12-02T20:00:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3666": {
       "type": "pr",
@@ -4360,7 +4360,7 @@
       "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-12-02T20:02:00.000Z",
-      "lastSeen": "2026-12-02T20:02:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3661": {
       "type": "pr",
@@ -4368,9 +4368,9 @@
       "title": "feat: add Kiro file and folder icons",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3661",
       "status": "ported",
-      "classification": "missing",
+      "classification": "present",
       "firstSeen": "2026-12-02T20:05:00.000Z",
-      "lastSeen": "2026-12-02T20:05:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     },
     "pr-3660": {
       "type": "pr",
@@ -4380,7 +4380,877 @@
       "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-12-02T20:59:00.000Z",
-      "lastSeen": "2026-12-02T20:59:00.000Z"
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3675": {
+      "type": "issue",
+      "number": 3675,
+      "title": "[Icon Request]: Folder icons for catalog, chatgpt, marketing, system, architecture",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3675",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-3672": {
+      "type": "pr",
+      "number": 3672,
+      "title": "feat: add Unity asset file associations",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3672",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-3670": {
+      "type": "pr",
+      "number": 3670,
+      "title": "feat: add Minecraft server and tooling icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3670",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-3669": {
+      "type": "pr",
+      "number": 3669,
+      "title": "feat: add NeoForge, Forge, Quilt, Mixin and Stonecutter icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3669",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-3668": {
+      "type": "pr",
+      "number": 3668,
+      "title": "feat: add Crowdin icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3668",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3648": {
+      "type": "issue",
+      "number": 3648,
+      "title": "[Icon Request]: OpenSpec folder",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3648",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-3647": {
+      "type": "pr",
+      "number": 3647,
+      "title": "feat: add Vite folder icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3647",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-3646": {
+      "type": "pr",
+      "number": 3646,
+      "title": "feat: add TanStack folder icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3646",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3644": {
+      "type": "issue",
+      "number": 3644,
+      "title": "[Icon Request]: .vite folder",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3644",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3643": {
+      "type": "issue",
+      "number": 3643,
+      "title": "[Icon Request]: .tanstack folder",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3643",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-3642": {
+      "type": "pr",
+      "number": 3642,
+      "title": "feat: add pnpm store folder icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3642",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3641": {
+      "type": "issue",
+      "number": 3641,
+      "title": "[Icon Request]: pnpm-store",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3641",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-3625": {
+      "type": "pr",
+      "number": 3625,
+      "title": "feat: add icon for Cisco IOS config files",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3625",
+      "status": "ignored",
+      "classification": "review",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3623": {
+      "type": "issue",
+      "number": 3623,
+      "title": "[Icon Request]: Frappe ecosystem folder icon pack",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3623",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3621": {
+      "type": "issue",
+      "number": 3621,
+      "title": "[Icon Request]: wesl",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3621",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3609": {
+      "type": "issue",
+      "number": 3609,
+      "title": "[Icon Request]: <a11y>",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3609",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3605": {
+      "type": "issue",
+      "number": 3605,
+      "title": "[Icon Request]: <kilo code> <memory & remember>",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3605",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3597": {
+      "type": "issue",
+      "number": 3597,
+      "title": "[Icon Request]: Frankenphp",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3597",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-3593": {
+      "type": "pr",
+      "number": 3593,
+      "title": "feat: add icons for Cython extensions",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3593",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3592": {
+      "type": "issue",
+      "number": 3592,
+      "title": "[Icon Request]: Cython",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3592",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3590": {
+      "type": "issue",
+      "number": 3590,
+      "title": "[Icon Request]: Sqitch",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3590",
+      "status": "pending",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3588": {
+      "type": "issue",
+      "number": 3588,
+      "title": "[Icon Request]: Metadata",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3588",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3587": {
+      "type": "issue",
+      "number": 3587,
+      "title": "[Icon Request]: Tool",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3587",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3585": {
+      "type": "issue",
+      "number": 3585,
+      "title": "[Icon Request]: GitHub",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3585",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-3579": {
+      "type": "pr",
+      "number": 3579,
+      "title": "feat: add docusaurus icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3579",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-3578": {
+      "type": "pr",
+      "number": 3578,
+      "title": "feat: add weapp-vite icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3578",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3571": {
+      "type": "issue",
+      "number": 3571,
+      "title": "Change the C# icon color to purple",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3571",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-3565": {
+      "type": "pr",
+      "number": 3565,
+      "title": "feat: add .forge folder icon for ForgeKit projects",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3565",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3564": {
+      "type": "issue",
+      "number": 3564,
+      "title": "[Icon Request]: etl",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3564",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3562": {
+      "type": "issue",
+      "number": 3562,
+      "title": "[Icon Request]: Kubernetes - Separate Anible yalms from kuberntenes yamls and folders?",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3562",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3556": {
+      "type": "issue",
+      "number": 3556,
+      "title": "[Icon Request]: FluxCD",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3556",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3265": {
+      "type": "issue",
+      "number": 3265,
+      "title": "notification, real time, sockets and order folder and schema files",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3265",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-3077": {
+      "type": "issue",
+      "number": 3077,
+      "title": "Feature Request: Option to Align Icons with Folder Arrows (Instead of Aligning Icons)",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3077",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-2419": {
+      "type": "issue",
+      "number": 2419,
+      "title": "Icons for PyCharm",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2419",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-2317": {
+      "type": "issue",
+      "number": 2317,
+      "title": "Vlang’s icon and Verilog‘s icon are same in vscode？Verilog icon is occupied by vlang icon？",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2317",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-2311": {
+      "type": "issue",
+      "number": 2311,
+      "title": "The 5.0+ icons looks worse on my system than the 4.34 icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2311",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-2266": {
+      "type": "issue",
+      "number": 2266,
+      "title": "Redux-store,Redux-reduces icon does'nt work",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2266",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-2233": {
+      "type": "issue",
+      "number": 2233,
+      "title": "Angular/NestJS Icons within a Nx Monorepo",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2233",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-2210": {
+      "type": "issue",
+      "number": 2210,
+      "title": "[Icon with like hand] <Liked Folder>",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2210",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-2179": {
+      "type": "issue",
+      "number": 2179,
+      "title": "File nesting misaligned when folder theme disabled",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2179",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-2177": {
+      "type": "issue",
+      "number": 2177,
+      "title": "I want to have a specific icon for a file(s) in vscode with Material Icon Theme Extension",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2177",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-2135": {
+      "type": "issue",
+      "number": 2135,
+      "title": "Icons customizations don't work in vscode-server",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2135",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-2109": {
+      "type": "issue",
+      "number": 2109,
+      "title": "Netlify file icon should be used also for `_redirects` and `_headers` files",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2109",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-2043": {
+      "type": "issue",
+      "number": 2043,
+      "title": "[Functionality Request] Folder icons for NextJS Route Groups",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2043",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-2006": {
+      "type": "issue",
+      "number": 2006,
+      "title": "dto icon PR exists but not yet merged",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2006",
+      "status": "ignored",
+      "classification": "review",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1714": {
+      "type": "issue",
+      "number": 1714,
+      "title": "Julia folder icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1714",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1704": {
+      "type": "issue",
+      "number": 1704,
+      "title": "Feature icon PHP for Interface",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1704",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1616": {
+      "type": "issue",
+      "number": 1616,
+      "title": "[Folder Request] Visual Studio",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1616",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1454": {
+      "type": "issue",
+      "number": 1454,
+      "title": "Correct folder icons is not displaying when using path intellisense ",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1454",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1327": {
+      "type": "issue",
+      "number": 1327,
+      "title": "Icons searcheable on description",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1327",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1200": {
+      "type": "issue",
+      "number": 1200,
+      "title": "Icon for dto folder",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1200",
+      "status": "ignored",
+      "classification": "review",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1199": {
+      "type": "issue",
+      "number": 1199,
+      "title": "Icons for enum folder",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1199",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1197": {
+      "type": "issue",
+      "number": 1197,
+      "title": "Icons for modal and dialog folder",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1197",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1134": {
+      "type": "issue",
+      "number": 1134,
+      "title": "Add JSON file alternative icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1134",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1086": {
+      "type": "issue",
+      "number": 1086,
+      "title": "[request] icon for .glsl 🙂",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1086",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1045": {
+      "type": "issue",
+      "number": 1045,
+      "title": "Proposal for fallback icons to enhance the capabilities of the existing icon asset",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1045",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1028": {
+      "type": "issue",
+      "number": 1028,
+      "title": "Absolute paths to custom file icons don't work",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1028",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-1002": {
+      "type": "issue",
+      "number": 1002,
+      "title": "add an icon for the \"crud\" folder",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/1002",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-986": {
+      "type": "issue",
+      "number": 986,
+      "title": "Feature / features folder icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/986",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-983": {
+      "type": "issue",
+      "number": 983,
+      "title": "module / modules folder icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/983",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-975": {
+      "type": "issue",
+      "number": 975,
+      "title": "Chapel file icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/975",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-974": {
+      "type": "issue",
+      "number": 974,
+      "title": "Alternate generic folder icon for git repositories",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/974",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-945": {
+      "type": "issue",
+      "number": 945,
+      "title": "[Folder Request] Language folders",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/945",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-944": {
+      "type": "issue",
+      "number": 944,
+      "title": "[Folder Request] Java and Kotlin",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/944",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-924": {
+      "type": "issue",
+      "number": 924,
+      "title": "[Icon  Request] QASM",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/924",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-839": {
+      "type": "issue",
+      "number": 839,
+      "title": "Angular Icon color and Icon suggestion",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/839",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-808": {
+      "type": "issue",
+      "number": 808,
+      "title": "Angular + Nest Icon Pack",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/808",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-789": {
+      "type": "issue",
+      "number": 789,
+      "title": " Icons for folders",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/789",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-772": {
+      "type": "issue",
+      "number": 772,
+      "title": "Separate colour for expanded folders",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/772",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-768": {
+      "type": "issue",
+      "number": 768,
+      "title": "Expose folder icons as file icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/768",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-719": {
+      "type": "issue",
+      "number": 719,
+      "title": "Icons for HTML Objects : button, input ....",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/719",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-716": {
+      "type": "issue",
+      "number": 716,
+      "title": "[Icons Request] : Folder icons for well-known objects",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/716",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-691": {
+      "type": "issue",
+      "number": 691,
+      "title": "Add folder icons to resolvers, typeDefs, directives",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/691",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-676": {
+      "type": "issue",
+      "number": 676,
+      "title": "JavaScript files icon is indistinguishable from api and assets folder icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/676",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "pr-657": {
+      "type": "pr",
+      "number": 657,
+      "title": "Add styled-components icon (https://styled-components.com)",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/657",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-640": {
+      "type": "issue",
+      "number": 640,
+      "title": "Add \"serializers\" folder icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/640",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-590": {
+      "type": "issue",
+      "number": 590,
+      "title": "Add folder icon for Angular Resolvers",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/590",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-586": {
+      "type": "issue",
+      "number": 586,
+      "title": "console, http and exceptions icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/586",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-557": {
+      "type": "issue",
+      "number": 557,
+      "title": "Add chameleon icon please",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/557",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-507": {
+      "type": "issue",
+      "number": 507,
+      "title": "stub & mock icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/507",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-495": {
+      "type": "issue",
+      "number": 495,
+      "title": "Match .tsx icon color with icon color from the .tsx test icons?",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/495",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-476": {
+      "type": "issue",
+      "number": 476,
+      "title": "Matrial Icon For Visual Studio ",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/476",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-350": {
+      "type": "issue",
+      "number": 350,
+      "title": "Angular folder icon suggestions",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/350",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-275": {
+      "type": "issue",
+      "number": 275,
+      "title": "add support for MobX folder icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/275",
+      "status": "pending",
+      "classification": "present",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-274": {
+      "type": "issue",
+      "number": 274,
+      "title": "Better Folder Icons [Collapsed/Not Collapsed]",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/274",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-232": {
+      "type": "issue",
+      "number": 232,
+      "title": "[IDEA] Add emojis (e.g. from Twitter) to set of available icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/232",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
+    },
+    "issue-187": {
+      "type": "issue",
+      "number": 187,
+      "title": "Additional folder icon suggestions (II)",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/187",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:08:05.432Z",
+      "lastSeen": "2026-12-02T19:08:05.432Z"
     }
   }
 }
