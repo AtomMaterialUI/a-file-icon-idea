@@ -4151,6 +4151,16 @@
       "classification": "missing",
       "firstSeen": "2026-12-02T18:45:00.000Z",
       "lastSeen": "2026-12-02T18:45:00.000Z"
+    },
+    "pr-3589": {
+      "type": "pr",
+      "number": 3589,
+      "title": "feat: add zod icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3589",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T18:50:00.000Z",
+      "lastSeen": "2026-12-02T18:50:00.000Z"
     }
   }
 }
