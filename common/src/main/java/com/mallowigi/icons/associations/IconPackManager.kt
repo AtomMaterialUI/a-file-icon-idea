@@ -44,6 +44,7 @@ class IconPackManager {
       IconPack.CSS      -> AtomSettingsConfig.instance.isUseCssIcons
       IconPack.RAILS    -> AtomSettingsConfig.instance.isUseRailsIcons
       IconPack.RECOIL   -> AtomSettingsConfig.instance.isUseRecoilIcons
+      IconPack.SOLID    -> AtomSettingsConfig.instance.isUseSolidIcons
       IconPack.TESTS    -> AtomSettingsConfig.instance.isUseTestsIcons
       else              -> return true
     }

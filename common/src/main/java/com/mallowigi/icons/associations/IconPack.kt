@@ -56,6 +56,9 @@ enum class IconPack {
   /** Recoil. */
   RECOIL,
 
+  /** SolidJS. */
+  SOLID,
+
   /** Tests. */
   TESTS
 }

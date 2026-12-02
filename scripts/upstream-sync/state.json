@@ -1667,7 +1667,7 @@
       "number": 2930,
       "title": "[Icon Request]: slices",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2930",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1727,7 +1727,7 @@
       "number": 2928,
       "title": "[Icon Request]:  processed",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2928",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1737,7 +1737,7 @@
       "number": 2920,
       "title": "[Icon Request]: Gateway",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2920",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -3167,7 +3167,7 @@
       "number": 2916,
       "title": "[Icon Request]: add solidjs iconpack",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2916",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"

@@ -111,6 +111,9 @@ class AtomSettingsConfig : BaseState(), PersistentStateComponent<AtomSettingsCon
   /** Whether Recoil Icons should be used. */
   var isUseRecoilIcons: Boolean by property(true)
 
+  /** Whether SolidJS Icons should be used. */
+  var isUseSolidIcons: Boolean by property(false)
+
   /** Whether Test Icons should be used. */
   var isUseTestsIcons: Boolean by property(true)
 
@@ -212,6 +215,7 @@ class AtomSettingsConfig : BaseState(), PersistentStateComponent<AtomSettingsCon
     isUseRailsIcons = true
     isUseRecoilIcons = true
     isUseReduxIcons = true
+    isUseSolidIcons = false
     isUseRubyIcons = true
     isUseTestsIcons = true
     isNewIconsEnabled = true

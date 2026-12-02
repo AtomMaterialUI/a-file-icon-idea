@@ -168,6 +168,7 @@ object AtomIcons {
     val NGRX: Icon = load("/settings/ngrx.svg")
     val NEXTJS: Icon = load("/settings/nextjs.svg")
     val RECOIL: Icon = load("/settings/recoil.svg")
+    val SOLID: Icon = load("/settings/solidjs.svg")
     val CSS: Icon = load("/settings/css.svg")
     val TESTS: Icon = load("/settings/tests.svg")
   }

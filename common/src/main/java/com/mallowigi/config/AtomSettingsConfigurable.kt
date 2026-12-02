@@ -240,6 +240,16 @@ class AtomSettingsConfigurable : BoundSearchableConfigurable(
           }
 
           row {
+            icon(AtomIcons.Settings.SOLID)
+              .gap(RightGap.SMALL)
+            checkBox(message("SettingsForm.useSolidIcons.checkbox"))
+              .bindSelected(settings::isUseSolidIcons)
+              .enabledIf(fileIconsCheckbox.selected)
+              .gap(RightGap.SMALL)
+              .comment(message("SettingsForm.useSolidIcons.tooltip"))
+          }
+
+          row {
             icon(AtomIcons.Settings.TESTS)
               .gap(RightGap.SMALL)
             checkBox(message("SettingsForm.useTestsIcons.checkbox"))
