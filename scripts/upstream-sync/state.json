@@ -4331,6 +4331,26 @@
       "classification": "missing",
       "firstSeen": "2026-12-02T19:58:00.000Z",
       "lastSeen": "2026-12-02T19:58:00.000Z"
+    },
+    "pr-3671": {
+      "type": "pr",
+      "number": 3671,
+      "title": "feat: add Flatpak and Flathub icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3671",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T20:00:00.000Z",
+      "lastSeen": "2026-12-02T20:00:00.000Z"
+    },
+    "pr-3667": {
+      "type": "pr",
+      "number": 3667,
+      "title": "feat: add Mergify icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3667",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T20:00:00.000Z",
+      "lastSeen": "2026-12-02T20:00:00.000Z"
     }
   }
 }
