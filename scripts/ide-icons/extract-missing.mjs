@@ -24,7 +24,7 @@ if (plugins.length === 0) {
   process.exit(1);
 }
 
-const variantSuffix = /(_dark|@2x|@20x20|_hovered|_selected)*\.svg$/i;
+const variantSuffix = /(_dark|@2x|@\d+x\d+|_hovered|_selected)*\.svg$/i;
 const normalize = (file) => basename(file).replace(variantSuffix, '.svg').toLowerCase();
 
 const repoNames = new Set(repoRoots.flatMap((dir) => walk(join(resources, dir))).filter((f) => f.endsWith('.svg')).map(normalize));

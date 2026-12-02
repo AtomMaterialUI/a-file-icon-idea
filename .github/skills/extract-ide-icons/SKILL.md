@@ -24,7 +24,7 @@ Detect IDE icons that exist in an installed JetBrains IDE but have no counterpar
 ## How matching works
 
 - Repo overrides live in `common/src/main/resources/{icons,files,glyphs}/plugins/<plugin>/` and are partly flattened relative to jar paths,
-  so matching is by **normalized filename** (strip `_dark`, `@2x`, `@20x20`, `_hovered`, `_selected`; lowercase), not by path.
+  so matching is by **normalized filename** (strip `_dark`, `@2x`, `@NxN` sizes, `_hovered`, `_selected`; lowercase), not by path.
 - Only jar entries under `icons/` ending in `.svg` are considered.
 - If the repo folder name differs from the IDE plugin folder, add it to `pluginAliases` in the script (currently `javascript-plugin` -> `javascript`).
 
