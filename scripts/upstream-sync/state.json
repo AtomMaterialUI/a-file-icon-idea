@@ -7,7 +7,7 @@
       "number": 3550,
       "title": "feat: add tensorflow folder icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3550",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -17,7 +17,7 @@
       "number": 3549,
       "title": "feat: add keras file icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3549",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -67,7 +67,7 @@
       "number": 3529,
       "title": "feat: add nika file and folder icons",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3529",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -77,7 +77,7 @@
       "number": 3523,
       "title": "feat: add cronjob's folder icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3523",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -87,7 +87,7 @@
       "number": 3522,
       "title": "feat: add ocx icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3522",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1027,7 +1027,7 @@
       "number": 3525,
       "title": "[Icon Request]: lifecycle folder directory",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3525",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -4121,6 +4121,16 @@
       "classification": "present",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
+    },
+    "pr-2499": {
+      "type": "pr",
+      "number": 2499,
+      "title": "Improve icon review workflow",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/2499",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T18:30:00.000Z",
+      "lastSeen": "2026-12-02T18:30:00.000Z"
     }
   }
 }
