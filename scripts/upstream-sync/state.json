@@ -1777,7 +1777,7 @@
       "number": 2891,
       "title": "[Icon Request]: Codemod",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2891",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
