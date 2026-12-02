@@ -4161,6 +4161,16 @@
       "classification": "missing",
       "firstSeen": "2026-12-02T18:50:00.000Z",
       "lastSeen": "2026-12-02T18:50:00.000Z"
+    },
+    "pr-3581": {
+      "type": "pr",
+      "number": 3581,
+      "title": "feat: add NXD language icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3581",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T18:45:00.000Z",
+      "lastSeen": "2026-12-02T18:45:00.000Z"
     }
   }
 }
