@@ -397,7 +397,7 @@
       "number": 3248,
       "title": "feat: Add convex file and folder icons",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3248",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -427,7 +427,7 @@
       "number": 3225,
       "title": "Added filepaths to support the .config directory proposal ahead of time (adopted by prisma)",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3225",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1397,7 +1397,7 @@
       "number": 3195,
       "title": "[Icon Request]: goosyignore",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3195",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1417,7 +1417,7 @@
       "number": 3227,
       "title": "[Icon Request]: Alchemy",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3227",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1427,7 +1427,7 @@
       "number": 3214,
       "title": "[Icon Request]: <CangJie>",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3214",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1437,7 +1437,7 @@
       "number": 3167,
       "title": "[Icon Request]: solidjs",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3167",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1457,7 +1457,7 @@
       "number": 3159,
       "title": "[Icon Request]: slurm",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3159",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1527,7 +1527,7 @@
       "number": 3097,
       "title": "[Icon Request]: Autoconf",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/3097",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
