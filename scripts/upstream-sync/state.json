@@ -227,7 +227,7 @@
       "number": 3443,
       "title": "feat: add fileonix icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3443",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -267,7 +267,7 @@
       "number": 3407,
       "title": "feat: Add aspire icon for apphost.ts and apphost.cs",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3407",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -297,7 +297,7 @@
       "number": 3393,
       "title": "feat(icon): File and folder icons for Postgraphile",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3393",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -317,7 +317,7 @@
       "number": 3370,
       "title": "Add official icon support for .aura files",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3370",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
