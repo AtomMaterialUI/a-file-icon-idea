@@ -1747,7 +1747,7 @@
       "number": 2912,
       "title": "[Icon Request]: Keras",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2912",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1757,7 +1757,7 @@
       "number": 2911,
       "title": "[Icon Request]: PyTorch",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2911",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -1767,7 +1767,7 @@
       "number": 2909,
       "title": "[Icon Request]: Laravel",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/issues/2909",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-31T18:05:01.906Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
