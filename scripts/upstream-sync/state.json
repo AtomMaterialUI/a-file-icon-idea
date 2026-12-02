@@ -377,7 +377,7 @@
       "number": 3269,
       "title": "feat: add devops folder icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3269",
-      "status": "pending",
+      "status": "ported",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
@@ -387,7 +387,7 @@
       "number": 3250,
       "title": "feat: add Dooor folder icon",
       "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3250",
-      "status": "pending",
+      "status": "ignored",
       "classification": "missing",
       "firstSeen": "2026-07-30T19:10:13.183Z",
       "lastSeen": "2026-07-31T18:05:01.906Z"
