@@ -4351,6 +4351,36 @@
       "classification": "missing",
       "firstSeen": "2026-12-02T20:00:00.000Z",
       "lastSeen": "2026-12-02T20:00:00.000Z"
+    },
+    "pr-3666": {
+      "type": "pr",
+      "number": 3666,
+      "title": "Add Z+ language file icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3666",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T20:02:00.000Z",
+      "lastSeen": "2026-12-02T20:02:00.000Z"
+    },
+    "pr-3661": {
+      "type": "pr",
+      "number": 3661,
+      "title": "feat: add Kiro file and folder icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3661",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T20:05:00.000Z",
+      "lastSeen": "2026-12-02T20:05:00.000Z"
+    },
+    "pr-3660": {
+      "type": "pr",
+      "number": 3660,
+      "title": "Add new folder icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3660",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T20:59:00.000Z",
+      "lastSeen": "2026-12-02T20:59:00.000Z"
     }
   }
 }
