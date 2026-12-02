@@ -4231,6 +4231,86 @@
       "classification": "missing",
       "firstSeen": "2026-12-02T19:05:00.000Z",
       "lastSeen": "2026-12-02T19:05:00.000Z"
+    },
+    "pr-3598": {
+      "type": "pr",
+      "number": 3598,
+      "title": "Feat/add cangjie icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3598",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:10:00.000Z",
+      "lastSeen": "2026-12-02T19:10:00.000Z"
+    },
+    "pr-3591": {
+      "type": "pr",
+      "number": 3591,
+      "title": "feat: add icon for .box files",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3591",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:15:00.000Z",
+      "lastSeen": "2026-12-02T19:15:00.000Z"
+    },
+    "pr-3659": {
+      "type": "pr",
+      "number": 3659,
+      "title": "feat: add accessibility file and folder icons",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3659",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:20:00.000Z",
+      "lastSeen": "2026-12-02T19:20:00.000Z"
+    },
+    "pr-3654": {
+      "type": "pr",
+      "number": 3654,
+      "title": "feat: add GujaratiLang (.gj) file icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3654",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:20:00.000Z",
+      "lastSeen": "2026-12-02T19:20:00.000Z"
+    },
+    "pr-3649": {
+      "type": "pr",
+      "number": 3649,
+      "title": "feat: add OpenSpec folder icon",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3649",
+      "status": "ported",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:25:00.000Z",
+      "lastSeen": "2026-12-02T19:25:00.000Z"
+    },
+    "pr-3640": {
+      "type": "pr",
+      "number": 3640,
+      "title": "feat: add KivaDB icon for .kva files",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3640",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:30:00.000Z",
+      "lastSeen": "2026-12-02T19:30:00.000Z"
+    },
+    "pr-3639": {
+      "type": "pr",
+      "number": 3639,
+      "title": "feat: add icon for umlet file [uxf]",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3639",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:35:00.000Z",
+      "lastSeen": "2026-12-02T19:35:00.000Z"
+    },
+    "pr-3629": {
+      "type": "pr",
+      "number": 3629,
+      "title": "feat: add icon for Telvax (.tvx)",
+      "url": "https://github.com/material-extensions/vscode-material-icon-theme/pull/3629",
+      "status": "ignored",
+      "classification": "missing",
+      "firstSeen": "2026-12-02T19:40:00.000Z",
+      "lastSeen": "2026-12-02T19:40:00.000Z"
     }
   }
 }
